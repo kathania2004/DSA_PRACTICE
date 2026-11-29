@@ -325,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0856-score-of-parentheses](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0856-score-of-parentheses) |
 | [0917-reverse-only-letters](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0917-reverse-only-letters) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [0926-flip-string-to-monotone-increasing](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0926-flip-string-to-monotone-increasing) |
 | [1021-remove-outermost-parentheses](https://github.com/kathania2004/DSA_PRACTICE/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kathania2004/DSA_PRACTICE/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1048-longest-string-chain](https://github.com/kathania2004/DSA_PRACTICE/tree/master/1048-longest-string-chain) |
@@ -465,6 +466,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0647-palindromic-substrings](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0678-valid-parenthesis-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0918-maximum-sum-circular-subarray) |
+| [0926-flip-string-to-monotone-increasing](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0926-flip-string-to-monotone-increasing) |
 | [0931-minimum-falling-path-sum](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0931-minimum-falling-path-sum) |
 | [1048-longest-string-chain](https://github.com/kathania2004/DSA_PRACTICE/tree/master/1048-longest-string-chain) |
 | [1140-stone-game-ii](https://github.com/kathania2004/DSA_PRACTICE/tree/master/1140-stone-game-ii) |
