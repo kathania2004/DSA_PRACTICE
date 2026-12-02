@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0621-task-scheduler) |
+| [0624-maximum-distance-in-arrays](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0624-maximum-distance-in-arrays) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0628-maximum-product-of-three-numbers) |
 | [0643-maximum-average-subarray-i](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0643-maximum-average-subarray-i) |
 | [0646-maximum-length-of-pair-chain](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0646-maximum-length-of-pair-chain) |
@@ -522,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0409-longest-palindrome) |
 | [0455-assign-cookies](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0621-task-scheduler) |
+| [0624-maximum-distance-in-arrays](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0646-maximum-length-of-pair-chain) |
 | [0670-maximum-swap](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0670-maximum-swap) |
 | [0678-valid-parenthesis-string](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0678-valid-parenthesis-string) |
