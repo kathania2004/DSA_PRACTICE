@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0234-palindrome-linked-list) |
 | [0287-find-the-duplicate-number](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0287-find-the-duplicate-number) |
+| [0344-reverse-string](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0455-assign-cookies) |
 | [0647-palindromic-substrings](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0647-palindromic-substrings) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0257-binary-tree-paths) |
 | [0290-word-pattern](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0290-word-pattern) |
+| [0344-reverse-string](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/kathania2004/DSA_PRACTICE/tree/master/0389-find-the-difference) |
