@@ -1,19 +1,15 @@
 class Solution {
     public void moveZeroes(int[] nums) {
         
-        int count = 0;
-
-        // If the element is non-zero, replace the element
-        // at index 'count' with this element and increment
-        // count
-        for (int i = 0; i < nums.length; i++) {
-            if (nums[i] != 0)
-                nums[count++] = nums[i];
+      int n = nums.length;
+      int count = 0;
+      for(int i = 0;i < n;i++){
+        if(nums[i] != 0){
+            int temp = nums[count];
+            nums[count] = nums[i];
+            nums[i] = temp;
+            count++; 
         }
-
-        // Now all non-zero elements have been shifted to
-        // the front. Make all elements 0 from count to end.
-        while (count < nums.length)
-            nums[count++] = 0;
+      }
     }
 }
